@@ -2,6 +2,7 @@
 
 using Sistema_Academico;
 Aluno aluno = new Aluno();
+Professor professor = new Professor();
 Console.WriteLine("============ Bem-vindo ao sistema academico ============");
 menuPrincipal();
 
@@ -60,4 +61,31 @@ void menuPrincipal()
     Console.WriteLine("Digite a matricula do aluno");
     _matricula = Console.ReadLine();
     Console.WriteLine($"{aluno.buscarporMatricula(_matricula)}");
+}
+void cadastraProfessor()
+{
+    Console.WriteLine("Digite o nome do professor");
+    professor.Nome = Console.ReadLine();
+    Console.WriteLine("Digite a data de nascimento");
+    professor.DataN = DateTime.Parse(Console.ReadLine());
+    Console.WriteLine("Digite o Cpf do professor");
+    professor.Cpf = Console.ReadLine();
+    Console.WriteLine("Digite o e-mail do professor");
+    professor.Email = Console.ReadLine();
+    Console.WriteLine("Digite o registro do professor");
+    professor.Registro = Console.ReadLine();
+    Console.WriteLine("Digite o departamento do professor");
+    professor.Departamento = Console.ReadLine();
+    Console.WriteLine("Digite a turma do aluno");
+    professor.Titulacao = Console.ReadLine();
+}
+
+string value = "Digite o Registro do professor";
+
+void buscaProfessor()
+{
+    string _registro;
+    Console.WriteLine(value);
+    _registro = Console.ReadLine();
+    Console.WriteLine($"{professor.buscarporRegistro(_registro)}");
 }

@@ -19,7 +19,7 @@ namespace Sistema_Academico
 
         public string buscarporRegistro( string _registro)
         {
-            if (_registro ==  registro)
+            if (_registro ==  registro) 
             {
                 return $"O professor {Nome} faz parte do deparamento de {departamento} " +
                     $"e tem a titulação de {titulacao} sobre o registro {registro}";
